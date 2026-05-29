@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanggar Mawa Rane</title>
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/beranda.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #f3f4f6;
+            color: #111827;
+        }
+
+        .hero-wrapper {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px 120px;
+            background: linear-gradient(180deg, rgba(15,23,42,0.9), rgba(15,23,42,0.9)), url('img/bg.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .hero-wrapper h1 {
+            font-size: clamp(36px, 6vw, 68px);
+            margin-bottom: 16px;
+            line-height: 1.05;
+        }
+
+        .hero-wrapper p {
+            font-size: clamp(16px, 2vw, 22px);
+            max-width: 720px;
+            margin: 0 auto 30px;
+            color: rgba(255, 255, 255, 0.88);
+            line-height: 1.7;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            justify-content: center;
+        }
+
+        .hero-buttons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 28px;
+            border-radius: 999px;
+            text-decoration: none;
+            color: white;
+            background: #ef4444;
+            font-weight: 600;
+            transition: transform .2s ease, background .2s ease;
+        }
+
+        .hero-buttons a:hover {
+            transform: translateY(-2px);
+            background: #dc2626;
+        }
+
+        .section-links {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .section-links h2 {
+            font-size: clamp(28px, 4vw, 42px);
+            margin-bottom: 24px;
+            text-align: center;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .card-link {
+            padding: 28px;
+            background: white;
+            border-radius: 24px;
+            box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+            display: grid;
+            gap: 16px;
+            color: #111827;
+            text-decoration: none;
+        }
+
+        .card-link h3 {
+            margin: 0;
+            font-size: 22px;
+        }
+
+        .card-link p {
+            margin: 0;
+            color: #475569;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 768px) {
+            .hero-wrapper {
+                padding-top: 120px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .navbar {
+                padding: 16px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo">MAWA RANE</div>
+        <div class="menu">
+            <a href="kegiatan.php">Kegiatan</a>
+            <a href="galeri.php">Galeri</a>
+            <a href="profil.php">Profil</a>
+            <a href="layanan.php">Layanan</a>
+        </div>
+    </div>
+
+    <main class="hero-wrapper">
+        <h1>Selamat Datang di Sanggar Mawa Rane</h1>
+        <p>Temukan kegiatan, galeri, profil, dan layanan kami. Website ini dibuat agar tampil rapi di HP, tablet, dan laptop.</p>
+
+        <div class="hero-buttons">
+            <a href="kegiatan.php">Lihat Kegiatan</a>
+            <a href="galeri.php">Lihat Galeri</a>
+        </div>
+    </main>
+
+    <section class="section-links">
+        <h2>Menu Cepat</h2>
+        <div class="card-grid">
+            <a class="card-link" href="kegiatan.php">
+                <h3>Kegiatan</h3>
+                <p>Semua kegiatan sanggar ditampilkan dengan layout responsif dan rapi.</p>
+            </a>
+            <a class="card-link" href="galeri.php">
+                <h3>Galeri</h3>
+                <p>Lihat koleksi foto dan dokumentasi kegiatan sanggar.</p>
+            </a>
+            <a class="card-link" href="profil.php">
+                <h3>Profil</h3>
+                <p>Informasi tentang sanggar, visi misi, dan ketua sanggar.</p>
+            </a>
+            <a class="card-link" href="layanan.php">
+                <h3>Layanan</h3>
+                <p>Tampilkan layanan yang tersedia serta harga dengan tampilan sederhana.</p>
+            </a>
+        </div>
+    </section>
+</body>
+</html>

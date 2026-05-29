@@ -1,0 +1,72 @@
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:#f1f5f9;
+}
+
+/* HEADER */
+.ga-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:30px 10%;
+}
+
+/* BUTTON */
+.btn{
+    background:#3b82f6;
+    color:white;
+    padding:10px 18px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:500;
+}
+
+.btn:hover{
+    background:#2563eb;
+}
+
+/* GRID */
+.ga-grid{
+    padding:0 10% 50px;
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+    gap:25px;
+}
+
+/* CARD */
+.ga-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.ga-card:hover{
+    transform:translateY(-5px);
+}
+
+/* IMAGE */
+.ga-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+/* BODY */
+.ga-body{
+    padding:15px;
+    text-align:center;
+}
+
+.ga-body h4{
+    margin:0 0 10px;
+}
+
+/* HAPUS */
+.hapus{
+    color:red;
+    text-decoration:none;
+    font-weight:500;
+}

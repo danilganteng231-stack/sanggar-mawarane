@@ -1,0 +1,108 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 60px;
+    background:rgba(0,0,0,0.7);
+    backdrop-filter: blur(10px);
+    z-index:999;
+}
+
+/* LOGO */
+.logo{
+    color:white;
+    font-size:22px;
+    font-weight:600;
+}
+
+/* MENU */
+.menu{
+    display:flex;
+    gap:30px;
+    align-items:center;
+}
+
+/* LINK */
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    color:#ff4d4d;
+}
+
+/* LOGIN BUTTON */
+.login-btn{
+    background:#ff4d4d;
+    padding:10px 25px;
+    border-radius:25px;
+}
+
+.login-btn:hover{
+    background:#ff3333;
+    color:white !important;
+}
+
+/* HAMBURGER */
+.hamburger{
+    display:none;
+    font-size:30px;
+    color:white;
+    cursor:pointer;
+}
+
+/* MOBILE */
+@media (max-width:768px){
+
+    .navbar{
+        padding:15px 20px;
+        height:auto;
+        flex-wrap:wrap;
+    }
+
+    .hamburger{
+        display:block;
+    }
+
+    .menu{
+        display:none;
+        flex-direction:column;
+        width:100%;
+        margin-top:15px;
+        gap:15px;
+        background:rgba(0,0,0,0.95);
+        padding:20px;
+        border-radius:12px;
+    }
+
+    .menu.active{
+        display:flex;
+    }
+
+    .menu a{
+        width:100%;
+        text-align:left;
+        font-size:16px;
+    }
+
+    .login-btn{
+        text-align:center !important;
+    }
+}

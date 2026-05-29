@@ -1,0 +1,97 @@
+/* PROFIL */
+.section{
+    padding:60px 8%;
+}
+
+.section h2{
+    margin-bottom:20px;
+}
+
+.section p{
+    line-height:1.8;
+    color:#555;
+}
+.visi-misi{
+    padding:60px 8%;
+    background:#fff;
+}
+
+.visi-misi h2{
+    font-size:36px;
+    margin-bottom:20px;
+}
+
+.visi-misi p,
+.visi-misi li{
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+}
+
+.visi-misi ul{
+    padding-left:20px;
+    margin-top:15px;
+}
+/* VISI MISI */
+.visi-misi{
+    padding: 60px 20px;
+    background: #f7f7f7;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.visi-card,
+.misi-card{
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.visi-card h2,
+.misi-card h2{
+    font-size: 32px;
+    margin-bottom: 18px;
+    color: #111;
+}
+
+.visi-card p{
+    font-size: 17px;
+    line-height: 1.8;
+    color: #555;
+}
+
+.misi-card ul{
+    padding-left: 20px;
+}
+
+.misi-card li{
+    font-size: 17px;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 12px;
+}
+
+/* MOBILE */
+@media (max-width:768px){
+
+    .visi-misi{
+        padding: 40px 15px;
+    }
+
+    .visi-card,
+    .misi-card{
+        padding: 22px;
+    }
+
+    .visi-card h2,
+    .misi-card h2{
+        font-size: 28px;
+    }
+
+    .visi-card p,
+    .misi-card li{
+        font-size: 15px;
+    }
+}

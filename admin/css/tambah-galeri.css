@@ -1,0 +1,59 @@
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#eef2ff,#f8fafc);
+}
+
+/* WRAPPER */
+.tg-wrap{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* CARD */
+.tg-card{
+    width:400px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+/* TITLE */
+.tg-card h2{
+    margin-bottom:20px;
+}
+
+/* INPUT */
+.tg-card input{
+    width:100%;
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    margin-bottom:15px;
+}
+
+/* IMAGE PREVIEW */
+.tg-img{
+    width:100%;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+/* BUTTON */
+.tg-card button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#3b82f6;
+    color:white;
+    cursor:pointer;
+}
+
+.tg-card button:hover{
+    background:#2563eb;
+}

@@ -1,0 +1,155 @@
+/* Shared responsive layout for admin data and form pages. */
+html,
+body{
+    max-width:100%;
+    overflow-x:hidden;
+}
+
+.wrapper{
+    display:flex;
+    min-height:100vh;
+    width:100%;
+}
+
+.wrapper > .content{
+    flex:1;
+    min-width:0;
+    margin-left:0 !important;
+    padding:clamp(20px,3vw,40px);
+}
+
+.wrapper .topbar{
+    gap:20px;
+}
+
+.wrapper .title{
+    font-size:clamp(30px,4vw,52px);
+    line-height:1.12;
+}
+
+.wrapper .subtitle{
+    font-size:clamp(16px,1.6vw,20px);
+    line-height:1.6;
+}
+
+.wrapper .cards{
+    grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));
+}
+
+.wrapper .card{
+    min-width:0;
+}
+
+.wrapper .card img{
+    max-width:100%;
+}
+
+.wrapper .buttons{
+    flex-wrap:wrap;
+}
+
+.wrapper .add-btn,
+.wrapper .edit-btn,
+.wrapper .delete-btn{
+    background:#64748b;
+    color:#fff;
+    transition:background .2s ease, transform .2s ease;
+}
+
+.wrapper .add-btn:hover,
+.wrapper .edit-btn:hover,
+.wrapper .delete-btn:hover{
+    background:#475569;
+}
+
+.wrapper .add-btn:focus-visible,
+.wrapper .edit-btn:focus-visible,
+.wrapper .delete-btn:focus-visible{
+    outline:3px solid #cbd5e1;
+    outline-offset:2px;
+}
+
+input,
+textarea{
+    max-width:100%;
+}
+
+.preview{
+    max-width:100%;
+    height:auto;
+    aspect-ratio:1;
+}
+
+@media(max-width:900px){
+    .wrapper{
+        flex-direction:column;
+    }
+
+    .wrapper .topbar{
+        align-items:flex-start;
+        flex-direction:column;
+        margin-bottom:24px;
+    }
+
+    .wrapper .add-btn{
+        display:inline-flex;
+        justify-content:center;
+        padding:14px 22px;
+    }
+
+    .wrapper .card{
+        padding:clamp(18px,4vw,28px);
+    }
+}
+
+@media(max-width:620px){
+    .wrapper > .content{
+        padding:16px;
+    }
+
+    .wrapper .subtitle{
+        margin-bottom:22px;
+    }
+
+    .wrapper .cards{
+        gap:16px;
+    }
+
+    .wrapper .card{
+        border-radius:18px;
+    }
+
+    .wrapper .card img{
+        height:190px;
+        border-radius:14px;
+        margin-bottom:16px;
+    }
+
+    .wrapper .card h2{
+        font-size:21px;
+    }
+
+    .wrapper .buttons{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .wrapper .buttons .btn,
+    .wrapper .buttons .edit-btn,
+    .wrapper .buttons .delete-btn{
+        display:flex;
+        justify-content:center;
+        width:100%;
+        padding:14px 18px;
+    }
+
+    .wrapper input,
+    .wrapper textarea{
+        font-size:16px;
+        padding:14px;
+    }
+
+    .wrapper textarea{
+        min-height:150px;
+    }
+}

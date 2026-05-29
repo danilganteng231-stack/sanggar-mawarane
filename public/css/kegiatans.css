@@ -1,0 +1,101 @@
+/* ADMIN KEGIATAN */
+.kg-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+.kg-header h2{
+    font-size:28px;
+}
+
+.kg-header .btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#3b82f6;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+.kg-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill, minmax(300px, 1fr));
+    gap:30px;
+}
+
+.kg-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.kg-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.kg-body{
+    padding:20px;
+}
+
+.kg-body h3{
+    margin-bottom:10px;
+}
+
+.kg-body p{
+    color:#666;
+    margin-bottom:10px;
+}
+
+.kg-body small{
+    color:#999;
+}
+
+.aksi{
+    display:flex;
+    gap:10px;
+    margin-top:15px;
+    align-items:stretch;
+}
+
+.aksi a,
+.aksi form{
+    flex:1;
+}
+
+.aksi form{
+    margin:0;
+}
+
+.aksi a,
+.aksi button{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:10px;
+    text-decoration:none;
+    border-radius:5px;
+    background:#3b82f6;
+    color:white;
+    min-height:42px;
+    border:none;
+    width:100%;
+    cursor:pointer;
+    font-family:'Poppins', sans-serif;
+    line-height:1;
+    transition:0.2s ease;
+}
+
+.aksi a:hover,
+.aksi button:hover{
+    filter:brightness(0.95);
+}
+
+.aksi .hapus{
+    background:#ef4444;
+}
